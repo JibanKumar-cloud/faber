@@ -1,7 +1,7 @@
 {
   "name": "faberwright",
-  "version": "0.4.4",
-  "description": "Faber: an agentic AI coding assistant for your terminal \u2014 streams, edits with diff approval, runs your tests, and remembers your project across sessions.",
+  "version": "0.4.5",
+  "description": "Faber: an agentic AI coding assistant for your terminal — streams, edits with diff approval, runs your tests, and remembers your project across sessions.",
   "type": "module",
   "license": "Apache-2.0",
   "engines": {
